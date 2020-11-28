@@ -1,6 +1,7 @@
 ##### Content page
 1. [Default skins](#default)
 1. [Mojang accounts](#mojang)
+1. [Available languages](#lang)
 
 ## <a name="default">Default skins</a>
 
@@ -50,3 +51,13 @@ Also, you should configure requests period. Mojang has set the delay to skin cha
 To calculate `period` parameter, use this simple formula: `60 / <accounts count>`.
 
 > **Warning**: Mojang blocks requests from some hostings, like OVH. So this feature will not available if you use those hostings.
+
+## <a name="lang">Languages</a>
+
+The plugin supports several languages and gives you an opportunity to add and modify existing language files. You can use official translations. For this just specify one of the language codes described below in the main configuration file.
+
+An official language codes:
+
+en_us - English (US)
+es_es - Spanish
+ru_ru - Russian
