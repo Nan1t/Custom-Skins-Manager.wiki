@@ -2,6 +2,6 @@
 
 - [How to install plugin](Installation)
 - [Commands and permissions](Commands)
-- [Usage](Usage)
+- [Configuring plugin](Configuring plugin)
 - [List of placeholders](Placeholders)
 - [Quick API Documentation](API)
