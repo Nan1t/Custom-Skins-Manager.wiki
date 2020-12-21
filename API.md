@@ -2,6 +2,7 @@
 1. [Basic concepts](#basic)
 2. [Spigot side](#spigot)
 3. [BungeeCord side](#bungee)
+4. [Events](#events)
 
 ## <a name="basic">Basic concepts</a>
 
@@ -65,3 +66,13 @@ SkinPlayer player = api.getPlayer("Player");
 Skin skin = new Skin("<texture here>", "<signature here>");
 api.setCustomSkin(player, skin);
 ```
+
+## <a name="events">Events</a>
+
+There are special events to control skin changing process.
+
+* `SkinChangeEvent` - Called before skin change. You can change skin that will be applied for player. Also can be cancelled.
+* `SkinChangedEvent` - Called after skin change. This just signal event. Cannot be cancelled. Contains old and new player's skins.
+* `SkinResetEvent` - Called before skin reset. Contains old player's skin. Can be cancelled.
+
+This events available on all platforms that CSM supports (Spigot/BungeeCord/Velocity).
