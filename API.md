@@ -13,6 +13,12 @@ You can create a new skin object, use constructor:
 ```java
 new Skin(String value, String signature);
 ```
+or use static method^
+```java
+Skin.of(String value, String signature);
+```
+
+> **Note**: `Skin` is immutable. Once you define it, you cannot change it in the future.
 
 `SkinsAPI` is the general interface for interacting with the API. It contains many methods. There is description of most useful:
 
