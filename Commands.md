@@ -36,8 +36,8 @@
 
 **Permission**: `csm.skull.url`
 
-`/skull to <player> from <name>` - Give the player's skull with skin by name to another player  
-`/skull to <player> url <url>` - Give the player's skull with skin by image to another player
+`/skull to from <player> <name>` - Give the player's skull with skin by name to another player  
+`/skull to url <player> <url>` - Give the player's skull with skin by image to another player
 
 **Permission**: `csm.skull.to`
 
@@ -50,9 +50,9 @@
 ### <a name="admin">Admin commands</a>
 
 
-`/skin to <player> from <name>` - Set skin from name to <player>.  
-`/skin to <player> url <url> [slim]` - Set skin from image to <player>. Slim model is optional.  
-`/skin to <player> set <texture> <signature>` - Set skin from texture/signature to <player>. This command is more quick that previous, because does not uses queue.  
-`/skin to <player> reset` - Reset player's skin to default
+`/skin to from <player> <name>` - Set skin from name to <player>.  
+`/skin to url <player> <url> [slim]` - Set skin from image to <player>. Slim model is optional.  
+`/skin to set <player> <texture> <signature>` - Set skin from texture/signature to <player>. This command is more quick that previous, because does not uses queue.  
+`/skin to reset <player>` - Reset player's skin to default
 
 **Permission**: `csm.skin.to`
