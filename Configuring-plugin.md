@@ -51,6 +51,6 @@ The plugin supports several languages and gives you an opportunity to add and mo
 
 An official language codes:
 
-en_us - English (US)
-es_es - Spanish
-ru_ru - Russian
+* en_us - English (US)
+* es_es - Spanish
+* ru_ru - Russian
