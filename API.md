@@ -13,7 +13,7 @@ You can create a new skin object, use constructor:
 ```java
 new Skin(String value, String signature);
 ```
-or use static method^
+or using static method
 ```java
 Skin.of(String value, String signature);
 ```
